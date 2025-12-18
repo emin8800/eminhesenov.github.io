@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emin Həsənov - CV</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+        }
+        .cv-container {
+            width: 210mm; /* A4 ölçüsü */
+            min-height: 297mm;
+            background-color: white;
+            display: flex;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        /* Sol tərəf (Göy hissə) */
+        .left-column {
+            width: 35%;
+            background-color: #1a3c5e; /* Tünd göy rəng */
+            color: white;
+            padding: 30px 20px;
+            text-align: left;
+        }
+        .photo-area {
+            width: 150px;
+            height: 150px;
+            background-color: #ddd;
+            border-radius: 50%;
+            margin: 0 auto 30px auto;
+            border: 4px solid white;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+            font-weight: bold;
+        }
+        .section-title-left {
+            font-size: 18px;
+            font-weight: bold;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+            letter-spacing: 2px;
+        }
+        .contact-info, .skills-list, .languages-list {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .contact-info div {
+            margin-bottom: 10px;
+        }
+        .skills-list ul, .languages-list ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .skills-list li, .languages-list li {
+            margin-bottom: 6px;
+        }
+        
+        /* Sağ tərəf (Ağ hissə) */
+        .right-column {
+            width: 65%;
+            padding: 40px;
+            color: #333;
+        }
+        .header-name {
+            font-size: 36px;
+            font-weight: bold;
+            color: #1a3c5e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .header-title {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        .section-title-right {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1a3c5e;
+            border-bottom: 2px solid #1a3c5e;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            margin-top: 25px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .content-text {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #444;
+            text-align: justify;
+        }
+        .job-item, .edu-item, .cert-item {
+            margin-bottom: 15px;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #000;
+        }
+        .job-company {
+            font-style: italic;
+            color: #555;
+        }
+        .date {
+            float: right;
+            font-size: 12px;
+            color: #666;
+            font-weight: normal;
+        }
+        .qualities-list li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <div class="left-column">
+        <div class="photo-area">
+            FOTO
+        </div>
+
+        <div class="section-title-left">ƏLAQƏ</div>
+        <div class="contact-info">
+            <div>📞 +994 51 596 68 41</div>
+            <div>📧 hesenovemin58@gmail.com</div>
+            <div>📍 Sumqayıt ş., İnşaatçılar qəs., ev 148A</div>
+        </div>
+
+        <div class="section-title-left">TƏHSİL</div>
+        <div class="contact-info">
+            <div><strong>Oracle Database 12c SQL</strong><br>10 Dek 2022 – 10 Mart 2023</div>
+            <br>
+            <div><strong>Python Proqramlaşdırma</strong><br>15 Apr 2023 – 15 Okt 2023</div>
+        </div>
+
+        <div class="section-title-left">BACARIQLAR</div>
+        <div class="skills-list">
+            <ul>
+                <li>• HTML, CSS, Bootstrap</li>
+                <li>• JavaScript, jQuery</li>
+                <li>• React, Redux Toolkit</li>
+                <li>• Python, Django</li>
+                <li>• MySQL</li>
+                <li>• Figma</li>
+                <li>• Git, GitHub</li>
+            </ul>
+        </div>
+
+        <div class="section-title-left">DİLLƏR</div>
+        <div class="languages-list">
+            <ul>
+                <li>• İngilis dili (Baza)</li>
+                <li>• Azərbaycan dili (Sərbəst)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="right-column">
+             <div class="header-name">EMİN HƏSƏNOV    (end_span)</div>
+             <div class="header-title">FULL-STACK PROQRAMÇI    (end_span)</div>
+
+        <div class="section-title-right">XÜLASƏ</div>
+        <p class="content-text">
+             Mən həvəsli və detallara önəm verən Full-stack (Django) Proqramçısıyam. Təmiz və istifadəçi dostu tətbiqlər yaratmaq ehtirasım məni daim bacarıqlarımı öyrənməyə və təkmilləşdirməyə sövq edir. [span_3] Əvvəlki fəaliyyətimdə mürəkkəb məlumat vizuallaşdırma komponentləri hazırlamış, təhlükəsiz REST API-lər dizayn etmiş və komandalarla sıx əməkdaşlıq etmişəm[span_3](end_span).
+        </p>
+        
+
+        <div class="section-title-right">İŞ TƏCRÜBƏSİ</div>
+        <div class="job-item">
+            <div class="job-title">Full-stack Proqramçı | Təcrübəçi <span class="date">MAY 2023 – HAL-HAZIRDA</span></div>
+            [span_4] <div class="job-company">MilliSoft[span_4](end_span)</div>
+        </div>
+        <div class="job-item">
+            <div class="job-title">Full-stack Mentor <span class="date">AVQUST 2023 – HAL-HAZIRDA</span></div>
+            [span_5] <div class="job-company">Developia[span_5](end_span)</div>
+        </div>
+
+        <div class="section-title-right">SERTİFİKATLAR</div>
+        <div class="cert-item">
+            <div class="job-title">Python Proqramlaşdırma Kursu <span class="date">OKTYABR 2023</span></div>
+            [span_6] <div class="job-company">Developia[span_6](end_span)</div>
+        </div>
+        <div class="cert-item">
+            <div class="job-title">Oracle Database 12c SQL <span class="date">MART 2023</span></div>
+            [span_7] <div class="job-company">Developia / Oracle[span_7](end_span)</div>
+        </div>
+
+        <div class="section-title-right">ŞƏXSİ KEYFİYYƏTLƏR</div>
+        <ul class="content-text qualities-list">
+            [span_8] <li>Agile/Scrum metodologiyaları ilə iş təcrübəsi[span_8](end_span)</li>
+            [span_9] <li>İnkişaf edən texnologiyalardan xəbərdar olma[span_9](end_span)</li>
+            [span_10] <li>Sürətli öyrənmə qabiliyyəti[span_10](end_span)</li>
+            [span_11] <li>RESTful API dizaynı və hazırlanması[span_11](end_span)</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
